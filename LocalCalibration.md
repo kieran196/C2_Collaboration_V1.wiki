@@ -13,4 +13,17 @@ Where HP = Calibrated head position, and oHP(x4, y4, z4) = Origin head position:
 
 **HP = (-x4 - x3, y4 - y3, z4 - z3)**
 
-Classes
+Class: syncTransformData: This class provides the Hololens with the positions and rotations of the controllers and Vive HMD. The original Vectors are being read from the Hololens each frame and is used to calibrate the Vive coordinate system on the Hololens. 
+
+
+Parameter  |    Default    |    Description
+-----------| ------------- | ---------------
+IsVive| VR (True), AR (False)| Tells the script whether it's currently running a Vive or Hololens
+VivePressed | false | Determines whether the Vive (VR user) controller was pressed
+ViveARPressed | false | Determines whether the Vive (AR user) controller was pressed
+Cmd/Rpc SyncControllerPress() | Empty | Synchronizes the VivePressed/ViveARPressed with the Hololens. client)
+Position/Rotation | Vector3.zero | The vive position/rotation of HMD and controllers.
+Cmd/Rpc SyncData | Empty | Synchronizes the vive position/rotation of HMD and controllers with Hololens. (client) 
+WrapAngles() | Empty | Wraps the angles of the HMD/Controllers to get the correct eulerAngles.
+
+Class: calibrationManager:
