@@ -6,3 +6,20 @@ Test
 * [Experimental Design](https://github.com/kieran196/C2_Collaboration_V1/wiki/Experimental-Design)
 * [Setting up the user-study](https://github.com/kieran196/C2_Collaboration_V1/wiki/User-study-setup)
 * [Recorded data](https://github.com/kieran196/C2_Collaboration_V1/wiki/UserStudyData)
+
+## **Networking**
+* [About the Networking Architecture]
+
+## **Avataring**
+* [3D Facial Recognition modelling]
+* [Inverse Kinematics/3pt tracking]
+* [Avatar synchronization across network] 
+
+## **Interaction Techniques**
+* Graphical User-interface
+* Collaboration Tools
+
+
+## **Calibration**
+
+
