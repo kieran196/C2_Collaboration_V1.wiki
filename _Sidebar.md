@@ -16,7 +16,7 @@ Test
 * [Avatar synchronization across network] 
 
 ## **Interaction Techniques**
-* Graphical User-interface(https://github.com/kieran196/C2_Collaboration_V1/wiki/GUI)
+* [Graphical User-interface](https://github.com/kieran196/C2_Collaboration_V1/wiki/GUI)
 * Collaboration Tools
 
 
