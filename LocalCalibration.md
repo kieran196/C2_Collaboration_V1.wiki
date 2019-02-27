@@ -13,7 +13,7 @@ Where HP = Calibrated head position, and oHP(x4, y4, z4) = Origin head position:
 
 **HP = (-x4 - x3, y4 - y3, z4 - z3)**
 
-Class: syncTransformData: This class provides the Hololens with the positions and rotations of the controllers and Vive HMD. The original Vectors are being read from the Hololens each frame and is used to calibrate the Vive coordinate system on the Hololens. 
+Class: **syncTransformData:** This class provides the Hololens with the positions and rotations of the controllers and Vive HMD. The original Vectors are being read from the Hololens each frame and is used to calibrate the Vive coordinate system on the Hololens. 
 
 
 Parameter  |    Default    |    Description
@@ -26,4 +26,20 @@ Position/Rotation | Vector3.zero | The vive position/rotation of HMD and control
 Cmd/Rpc SyncData | Empty | Synchronizes the vive position/rotation of HMD and controllers with Hololens. (client) 
 WrapAngles() | Empty | Wraps the angles of the HMD/Controllers to get the correct eulerAngles.
 
-Class: calibrationManager:
+Class: **calibrationManager** (Non-networked class, only accessible on HololensBranch): This class contains the core functionality of the Hololens/Vive collaboration process. The class is attached to the SteamVR cameraRig.
+
+Parameter  |    Default    |    Description
+-----------| ------------- | ---------------
+RootParent | VRMultiRigAttempt | The parent GameObject of the player
+OffSetAssigned | False | Tells the script whether the offset has been assigned yet
+AutoCalibrate | False | Ticking this will perform an automatic calibration instead of manual (It won't be as accurate however)
+Offset | Vector3.zero | The offset values inputted for the AutoCalibrate mentioned above. (Ignore this if AutoCalibrate is false)
+Table | Empty | A reference to the 'Table' GameObject that is used in the user-study
+GhostController | Empty | A reference to the AR 'Ghost' controller displayed on the Hololens
+
+Method       |   Parameters   |    Description
+-------------| -------------- | ---------------
+assignOffset() | controller (The Vive AR Controller) | This method calculates the offset that is used to calibrate the Vive TrackedObjects with the Hololens.
+assignControllers() | None | Gets a reference of the left/right controllers (and head)
+findLocalPlayer() | None | This method finds a reference of the local player. Since the script is only being run on the HoloLens branch the local player will always be a reference to the AR user.
+Update() | None | Calibrates the rightController/leftController and head based on the offset and origin positions (that are retrieved from the syncTransformData class shown above.
