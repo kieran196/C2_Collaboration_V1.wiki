@@ -8,7 +8,7 @@ Test
 * [Recorded data](https://github.com/kieran196/C2_Collaboration_V1/wiki/UserStudyData)
 
 ## **Networking**
-* [Networking Architecture]
+* [Networking Architecture](https://github.com/kieran196/C2_Collaboration_V1/wiki/Networking-Architecture)
 
 ## **Avataring**
 * [3D Facial Recognition modelling]
