@@ -43,7 +43,7 @@ Hardware used: Microsoft Hololens, (Optional) Zephyr Bioharness (With a computer
 
 5. The correct settings should now be configured. The run application and the Hololens should automatically connect to the host.
 
-[Click here to view calibration documentation](https://github.com/kieran196/C2_Collaboration_V1/wiki/LocalCalibration)
+[Click here to view calibration documentation](https://github.com/kieran196/C2_Collaboration_V1/wiki/Calibration)
 
 **Part 6. Calibration setup:** The AR user should now take the controller labelled 'AR' (labelled inside of the VR scene). The AR user uses the Vive controller inside the local environment as their input device.
 Note: (The air-tap gesture for the Hololens is also implemented but isn't as precise as the Vive controller)
