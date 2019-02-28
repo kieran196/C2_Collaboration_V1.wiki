@@ -10,7 +10,7 @@ Test
 
 ## **Player**
 * [Networking Architecture](https://github.com/kieran196/C2_Collaboration_V1/wiki/Networking-Architecture)
-* [Rig Synchronization]
+* [Rig Synchronization](https://github.com/kieran196/C2_Collaboration_V1/wiki/Camera-Rig-Handler)
 
 ## **Avataring**
 * [3D Facial Recognition modelling](https://github.com/kieran196/C2_Collaboration_V1/wiki/AvatarSDK)
