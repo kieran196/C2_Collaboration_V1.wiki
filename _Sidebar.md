@@ -6,6 +6,7 @@ Test
 * [Experimental Design](https://github.com/kieran196/C2_Collaboration_V1/wiki/Experimental-Design)
 * [Setting up the user-study](https://github.com/kieran196/C2_Collaboration_V1/wiki/User-study-setup)
 * [Recorded data](https://github.com/kieran196/C2_Collaboration_V1/wiki/UserStudyData)
+* [Block-selection Task Documentation]
 
 ## **Networking**
 * [Networking Architecture](https://github.com/kieran196/C2_Collaboration_V1/wiki/Networking-Architecture)
