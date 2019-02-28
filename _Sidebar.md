@@ -8,8 +8,9 @@ Test
 * [Recorded data](https://github.com/kieran196/C2_Collaboration_V1/wiki/UserStudyData)
 * [Block Selection Task Documentation](https://github.com/kieran196/C2_Collaboration_V1/wiki/Block-selection-task)
 
-## **Networking**
+## **Player**
 * [Networking Architecture](https://github.com/kieran196/C2_Collaboration_V1/wiki/Networking-Architecture)
+* [Rig Synchronization]
 
 ## **Avataring**
 * [3D Facial Recognition modelling](https://github.com/kieran196/C2_Collaboration_V1/wiki/AvatarSDK)
