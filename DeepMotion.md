@@ -4,3 +4,7 @@ For more accurate body-tracking their are two potential solutions:
 1. Attaching 2 additional vive trackers or OptiTracked objects to the users feet will considerably improve the Avatar prediction algorithms.
 or
 2. Using the Opti-Track settings set up in the project with a opti-track suit for full-body precise tracking.
+
+
+In order to add additional trackers locate the BodyPrefab (VRMultiRigAttempt prefab > SteamVR > CameraRig > BodyPrefab). Then open up the child GameObject root and select humanoidController. Drag the tracked feet GameObjects into the Tnt Humanoid Controller foot target references.
+![](https://i.gyazo.com/58d0ed1c232ae25e0881e1147edd157f.png)
