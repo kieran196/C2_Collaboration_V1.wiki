@@ -19,7 +19,7 @@ Test
 
 ## **Interaction Techniques**
 * [Graphical User-interface](https://github.com/kieran196/C2_Collaboration_V1/wiki/GUI)
-* Collaboration Tools
+* [Collaboration Tools](https://github.com/kieran196/C2_Collaboration_V1/wiki/Collaboration-Tools)
 
 
 ## **Calibration**
