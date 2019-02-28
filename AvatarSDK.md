@@ -2,4 +2,10 @@ In order to generate and display 3D avatar models we use the [Avatar SDK](https:
 
 The scene 'AvatarGalleryCloud' is the initial scene that we start with, and after the user picks/creates their Avatar they are redirected using the GUI to the main project scene.
 
-The full documentation of AvatarSDK can be found ![here](https://docs.avatarsdk.com/unity-plugin/1.6.0/index.html)
+The full documentation of AvatarSDK can be found [here](https://docs.avatarsdk.com/unity-plugin/1.6.0/index.html)
+
+**Uploading a facial image**
+![](https://gyazo.com/0f28a9fe316abc7a17739e7d01329fbd.png)
+
+**Generated 3D model**
+![](https://gyazo.com/2d90567948971c62b8a2784a0ae2f679.png)
