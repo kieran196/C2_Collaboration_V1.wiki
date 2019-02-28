@@ -1,9 +1,9 @@
 The user-study focuses on allowing AR users to monitor the mental workload of a VR user whilst the VR user performs a series of block-selection tasks. Inspired by the classic 'Whack-a-Mole' arcade game, blocks are spawned onto a virtual table located in-front of the VR user and overtime begin to slowly disappear. The objective of the VR user is to reach out and select the blocks before they become completely transparent (thus disappearing).
 
-![Alt Text](https://i.imgur.com/h4i1CW4.gif)
+![](https://github.com/kieran196/C2_Collaboration_V1/blob/master/GIFs/Block-Select-Task.gif)
 
 During the tasks, a [Zephyr Bioharness](https://www.zephyranywhere.com/) is attached around the VR participants waist and connected via Bluetooth connection to a PC. The purpose of the Bioharness is to record the VR participants heart rate during the tasks.
 
 Three conditions are measured throughout the experiment, with each condition consisting of a total 100 blocks spawned during the task. In the first condition, a constant spawn rate (1s) and destroy rate (2s) are set and remain static throughout the task, therefore the difficulty remains constant. For the second and third conditions an AR user is added into the task with the ability to manipulate the difficulty of the task by either changing how fast the blocks appear or how fast the blocks disappear. In the second condition AR users were supplied with statistical information showing a percentage of successful and missed selections and the VR users HR. In the third condition, the AR user can manipulate the task difficulty similar to the second condition. However, no additional information is supplied to the AR user therefore, only allowing them to make their decision to change the task difficulty based off observing the user. Throughout the task quantitative data was automatically recorded and logged to a .CSV excel file. Qualitative data was also recorded by having participants fill out a questionnaire following the completion of each task. Conditions were randomized for each participant, and after completing the tassk conditions, the local (AR) and remote (VR) user would swap roles. (A within-subject design.) 
 
-![Alt Text](https://i.imgur.com/TUd5z6o.gif)
+![](https://github.com/kieran196/C2_Collaboration_V1/blob/master/GIFs/Block-Select-Task.gif)
