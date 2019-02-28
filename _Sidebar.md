@@ -14,6 +14,7 @@ Test
 * [3D Facial Recognition modelling]
 * [Inverse Kinematics/3pt tracking]
 * [Avatar synchronization across network] 
+* [Avataring documentation]
 
 ## **Interaction Techniques**
 * [Graphical User-interface](https://github.com/kieran196/C2_Collaboration_V1/wiki/GUI)
