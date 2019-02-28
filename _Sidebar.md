@@ -16,7 +16,6 @@ Test
 * [3D Facial Recognition modelling](https://github.com/kieran196/C2_Collaboration_V1/wiki/AvatarSDK)
 * [Inverse Kinematics/3pt tracking](https://github.com/kieran196/C2_Collaboration_V1/wiki/DeepMotion)
 * [Avatar synchronization across network](https://github.com/kieran196/C2_Collaboration_V1/wiki/Avatar-Synchronization)
-* [Avataring documentation]
 
 ## **Interaction Techniques**
 * [Graphical User-interface](https://github.com/kieran196/C2_Collaboration_V1/wiki/GUI)
