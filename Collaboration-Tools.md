@@ -18,9 +18,10 @@ CmdCreateTexture() | position: The position where the texture spawns, eulerAngle
 
 # Block-building Tools
 Class: **ToolPicker**: These classes handle the functionality of different object spawning
+
 Parameter  |    Default    |    Description
 -----------| ------------- | ---------------
-cubePrefab/CylinderPrefab/spherePrefab/planePrefab| (prefab)| Stores a reference to the object prefab
+cubePrefab/CylinderPrefab/spherePrefab/planePrefab | (prefab)| Stores a reference to the object prefab
 
 Method       |   Parameters   |    Description
 -------------| -------------- | ---------------
