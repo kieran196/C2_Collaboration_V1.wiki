@@ -11,7 +11,7 @@ Test
 * [Networking Architecture](https://github.com/kieran196/C2_Collaboration_V1/wiki/Networking-Architecture)
 
 ## **Avataring**
-* [3D Facial Recognition modelling]
+* [3D Facial Recognition modelling](https://github.com/kieran196/C2_Collaboration_V1/wiki/AvatarSDK)
 * [Inverse Kinematics/3pt tracking]
 * [Avatar synchronization across network] 
 * [Avataring documentation]
